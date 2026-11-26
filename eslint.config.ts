@@ -33,7 +33,7 @@ export default defineConfig(globalIgnores(["dist/"]), {
     "@typescript-eslint/strict-boolean-expressions": "error",
     eqeqeq: "error",
     "no-param-reassign": "error",
-    "@typescript-eslint/no-unused-vars": "warn",
+    "@typescript-eslint/no-unused-vars": "error",
     "@typescript-eslint/naming-convention": [
       "error",
       { selector: "default", format: ["camelCase"] },
