@@ -1,0 +1,23 @@
+{
+  "name": "custom-eslint-rules",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "lint": "eslint --flag unstable_native_nodejs_ts_config .",
+    "demo:default": "eslint --flag unstable_native_nodejs_ts_config -c eslint.default-only.config.ts examples/",
+    "demo:mine": "eslint --flag unstable_native_nodejs_ts_config examples/",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@typescript-eslint/utils": "^8.72.1",
+    "eslint": "^10.13.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.72.1",
+    "vitest": "^5.0.5"
+  }
+}
